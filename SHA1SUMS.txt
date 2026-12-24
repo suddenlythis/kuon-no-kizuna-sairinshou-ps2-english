@@ -1,0 +1,13 @@
+Kuon no Kizuna: Sairinshou (PS2) - English translation v1.0 - SHA-1 checksums
+
+The release download
+aa0af5e326541f4eef47ac5be3856a6566a7012b  KuonNoKizunaSairinshou-EN-v1.0.zip
+
+Files inside the zip
+6f733b3fd6ae9fbd1a185d5b12e5db368af6e247  KuonNoKizunaSairinshou-EN-v1.0.xdelta
+
+Your original files
+a18b0ce60569ab8dc7a0faf98847e9c481e01b3d  Kuon no Kizuna - Sairinshou (Japan).iso
+
+After patching
+f5e0d7f9fc3a8980894aa2c61900912117203153  Kuon no Kizuna - Sairinshou (English).iso
